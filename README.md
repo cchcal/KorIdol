@@ -1,0 +1,2 @@
+# KorIdol
+Korean Study Webapp
